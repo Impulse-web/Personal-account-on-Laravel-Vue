@@ -11,12 +11,12 @@
 
 
 ## Структура проекта
-- `app/Models/` - Модели проекта (`User`)
-- `app/Http/Controllers/` - Контроллеры проекта (`AuthController`)
+- `app/Models/` - Модели проекта (`User`);
+- `app/Http/Controllers/` - Контроллеры проекта (`AuthController`);
 - `resources/views/` — Blade-представления (часть Laravel);
 - `resources/js/` — компоненты Vue, роутеры, сервисы (axios для API);
 - `database/migrations/` — схемы баз данных;
-- `public/` — статические ресурсы.
+- `public/` — статические ресурсы;
 
 
 ## Описание проекта
